@@ -9,6 +9,6 @@ Pic example:
 
 
 [structure]: ./structure.png
-[structure1]: ./ы.png
+[structure1]: ./s.png
 
 1
